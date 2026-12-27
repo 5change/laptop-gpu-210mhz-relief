@@ -1,0 +1,11 @@
+local_time,temp,util,watts,mhz,cap,sw_heat,hw_heat,brake
+2020-01-01T00:00:00+00:00,42,0,4,210,False,False,False,False
+2020-01-01T00:00:02+00:00,60,54,55,2640,False,False,False,False
+2020-01-01T00:00:04+00:00,57,99,410,210,True,False,False,False
+2020-01-01T00:00:06+00:00,55,99,450,210,True,False,False,False
+2020-01-01T00:00:08+00:00,53,20,15,405,False,False,False,False
+2020-01-01T00:00:10+00:00,52,15,14,405,False,False,False,False
+2020-01-01T00:00:12+00:00,50,10,8,405,False,False,False,False
+2020-01-01T00:00:14+00:00,51,40,35,1605,False,False,False,False
+2020-01-01T00:00:16+00:00,54,48,45,2370,False,False,False,False
+2020-01-01T00:00:18+00:00,55,55,53,2640,False,False,False,False
